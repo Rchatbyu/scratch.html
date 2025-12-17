@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Scratch Page - Football</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- From-scratch custom stylesheet (no Bootstrap) -->
+    <link rel="stylesheet" href="css/scratch.css" />
+</head>
+<body id="top">
+    <div class="content-wrapper">
+        <!-- HEADER DIV -->
+        <header class="page-header">
+            <h1>Football</h1>
+            <p class="tagline">
+                Football is an exciting team sport that allows millions of fans to enjoy competing together.
+            </p>
+
+            <nav class="top-nav">
+                <a href="index.html">Back to Professional Site</a>
+                <a href="#getting-started">Getting Started</a>
+                <a href="#favorites">Favorite Things</a>
+                <a href="#video">YouTube Video</a>
+                <a href="#tableau">Tableau Viz</a>
+                <a href="app.html">Web App</a>
+            </nav>
+        </header>
+
+        <!-- INTRO DIV -->
+        <section class="intro-section content-section">
+            <h2>Why I Enjoy Football</h2>
+            <p>
+                I grew up playing football and having my dad as a coach. This allowed me
+                to bond not only with kids my age, but also with my dad. I played all the
+                way through high school, and even though I do not play anymore, I still
+                enjoy watching football games with my dad and brothers.
+            </p>
+
+            <!-- Example image not from Bootstrap theme -->
+            <figure class="image-box">
+                <img
+                    src="images/football-game.jpg"
+                    alt="A football game being played on a field under the lights."
+                />
+                <figcaption>
+                    A favorite view: a football game in action on the field.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ON-PAGE ANCHOR TARGET -->
+        <section id="getting-started" class="content-section box">
+            <h2>Getting Started with Football</h2>
+            <p>
+                Below is an example of an ordered list containing an unordered list
+                (to satisfy the embedded list requirement) and some simple steps to
+                start playing football with friends.
+            </p>
+
+            <ol>
+                <li>
+                    Gather your players
+                    <ul>
+                        <li>Football can be played on almost any field with 4–22 people.</li>
+                        <li>Invite friends, family, or classmates to join.</li>
+                        <li>Decide whether you want to play tackle, two-hand touch, or flag.</li>
+                    </ul>
+                </li>
+                <li>Get a football and establish teams.</li>
+                <li>Watch a quick video to understand the basic rules and positions.</li>
+                <li>Set simple boundaries and start your first game.</li>
+            </ol>
+
+            <p>
+                You can <a href="#favorites">jump directly to my favorite things</a>
+                using this on-page anchor link.
+            </p>
+        </section>
+
+        <!-- FAVORITES SECTION (ANCHOR) -->
+        <section id="favorites" class="content-section">
+            <h2>My Favorite Things About Football</h2>
+            <p>
+                There are many reasons I still follow football closely even after I stopped playing.
+            </p>
+
+            <ul>
+                <li>I love the competitive aspect of football.</li>
+                <li>I love creating fun memories with my peers.</li>
+                <li>I love rooting for something bigger than myself.</li>
+            </ul>
+
+            <p class="highlight">
+                A game for all ages.
+            </p>
+        </section>
+
+        <!-- YOUTUBE EMBED -->
+<section id="video" class="content-section box">
+    <h2>Football Basics – YouTube Video</h2>
+    <p>
+        Below is a YouTube video that explains key ideas and basic rules of American football.
+    </p>
+
+    <div class="video-wrapper">
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/uM9iLQJzMO0"
+            title="YouTube video player — Guide to American Football"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+        ></iframe>
+    </div>
+</section>
+
+
+        <!-- TABLEAU EMBED -->
+        <section id="tableau" class="content-section">
+            <h2>NFL Teams by U.S. County – Tableau Visualization</h2>
+            <p>
+                This live Tableau Public visualization shows NFL teams mapped across U.S. counties.
+            </p>
+
+            <!-- START TABLEAU PLACEHOLDER -->
+            <div class="tableauPlaceholder" id="tableauViz">
+                <noscript>
+                    <a href="https://public.tableau.com/views/USCountiesNFLMap/NFLTeamsCountyMap">
+                        View the NFL Teams County Map on Tableau Public.
+                    </a>
+                </noscript>
+                <object class="tableauViz" style="display:none;">
+                    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                    <param name="embed_code_version" value="3" />
+                    <!-- Workbook / view name from your link -->
+                    <param name="name" value="USCountiesNFLMap/NFLTeamsCountyMap" />
+                    <param name="tabs" value="no" />
+                    <param name="toolbar" value="yes" />
+                    <param name="animate_transition" value="yes" />
+                    <param name="display_static_image" value="yes" />
+                    <param name="display_spinner" value="yes" />
+                    <param name="display_overlay" value="yes" />
+                    <param name="display_count" value="yes" />
+                    <param name="language" value="en-US" />
+                </object>
+            </div>
+
+            <script type="text/javascript">
+                // Tableau embed loader
+                var divElement = document.getElementById("tableauViz");
+                var vizElement = divElement.getElementsByTagName("object")[0];
+                vizElement.style.width = "100%";
+                vizElement.style.height = "600px";
+                var scriptElement = document.createElement("script");
+                scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+            <!-- END TABLEAU PLACEHOLDER -->
+        </section>
+
+        <!-- FOOTER DIV -->
+        <footer class="page-footer">
+            <p>
+                <a href="#top">Back to top</a> &middot;
+                <a href="index.html">Back to professional site</a> &middot;
+                <a href="app.html">Open the Web App</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
